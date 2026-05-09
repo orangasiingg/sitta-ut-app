@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> SITTA - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <img src="assets/logo-ut-small-.png" alt="Logo UT" class="nav-logo">
+            <h2>SITTA</h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+            <li><a href="tracking.html">Tracking Pengiriman</a></li>
+
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Laporan <i class="fas fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="#">Monitoring Progress DO Bahan Ajar</a>
+                    <a href="#">Rekap Bahan Ajar</a>
+                </div>
+            </li>
+            <li><a href="#">Histori Transaksi Bahan Ajar</a></li>
+            <li><a href="index.html" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Keluar</a></li>
+        </ul>
+    </nav>
+
+
+    <main class="dashboard-content">
+        <div class="welcome-card">
+            <h1 id="greetingMessage">Selamat Datang, Mahasiswa</h1>
+            <p>Selamat Datang di Dashboard Aplikasi SITTA Universitas Terbuka</p>
+        </div>
+
+        <div class="card-grid">
+            <div class="dash-card" onclick="window.location.href='stok.html'">
+                <i class="fas fa-book fa-3x"></i>
+                <h3>Informasi stok</h3>
+                <p>Lihat ketersediaan bahan Ajar</p>
+            </div>
+            <div class="dash-card" onclick="window.location.href='tracking.html'">
+                <i class="fas fa-truck-fast fa-3x"></i>
+                <h3>Tracking Pengiriman</h3>
+                <p>Lacak status pengiriman paket DO</p>
+            </div>
+        </div>
+
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

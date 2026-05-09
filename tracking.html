@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITTA - Tracking Pengiriman</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <img src="assets/logo-ut-small-.png" alt="Logo UT" class="nav-logo">
+            <h2>SITTA</h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+            <li><a href="tracking.html" class="active">Tracking Pengiriman</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Laporan <i class="fas fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="#">Monitoring Progress DO Bahan Ajar</a>
+                    <a href="#">Rekap Bahan Ajar</a>
+                </div>
+            </li>
+            <li><a href="#">Histori Transaksi Bahan Ajar</a></li>
+            <li><a href="index.html" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Keluar</a></li>
+        </ul>
+    </nav>
+
+    <main class="dashboard-content">
+        <div class="tracking-search-card">
+            <h2>Lacak Pengiriman Bahan Ajar</h2>
+            <p>Masukkan nomor Delivery Order (DO) untuk melihat status paket.</p>
+            <div class="search-box">
+                <input type="text" id="doInput" placeholder="Contoh: 2023001234">
+                <button type="button" id="searchBtn" class="btn-primary" style="width: auto; padding: 10px 25px;"><i class="fas fa-search"></i> Cari</button>
+            </div>
+        </div>
+
+        <div id="trackingResult" class="tracking-result-card" style="display: none;">
+            <div class="resi-header">
+                <div class="resi-info">
+                    <h3 id="displayNama">Nama Mahasiswa</h3>
+                    <p>Nomor DO: <strong id="displayDo">-</strong></p>
+                </div>
+                <div class="ekspedisi-info">
+                    <p><strong>Ekspedisi:</strong> <span id="displayEkspedisi">-</span></p>
+                    <p><strong>Total Bayar:</strong> <span id="displayTotal">-</span></p>
+                    <p><strong>Status:</strong> <span id="displayStatus">-</span></p>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <div class="timeline-container">
+                <h3>Perjalanan Paket</h3>
+                <ul class="timeline" id="timelineList">                    
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

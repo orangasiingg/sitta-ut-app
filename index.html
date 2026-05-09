@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITTA - Login</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+    <div class="login-container">
+        <div class="login-card">
+            
+            <img src="assets/logo-ut-small-.png" alt="Logo Universitas Terbuka" class="login-logo">
+
+            <h2>Selamat Datang</h2>
+            <p>Gunakan akun yang terdaftar untuk mengakses layanan SITTA UT</p>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-envelope icon"></i>
+                        <input type="email" id="email" placeholder="Masukkan email Anda" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock icon"></i>
+                    <input type="password" id="password" placeholder="Masukkan password" required>
+                    </div>
+                </div>
+
+                <div class="forgot-link">
+
+                    <a href="#" id="forgotPasswordBtn">Lupa password?</a>
+                </div>
+
+                <button type="button" id="loginBtn" class="btn-primary">Masuk</button>
+            </form>
+
+            <div class="register-link">
+
+                <p>Belum punya akun? <a href="#" id="registerBtn">Daftar</a></p>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="forgotModal" class="modal">
+        <div class="modal-content">
+            <span class="close-forgot">&times;</span>
+            <h3>Lupa Password</h3>
+            <p>Silakan masukkan email Anda untuk mereset password.</p>
+            <input type="email" placeholder="Email Anda" class="modal-input">
+            <button type="button" class="btn-primary" style="margin-top: 10px;">Kirim Link Reset</button>
+        </div>
+    </div>
+
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close-register">&times;</span>
+            <h3>Daftar Akun Baru</h3>
+            <p>Pendaftaran akun SITTA harus melalui persetujuan UT-Daerah.</p>
+            <button type="button" class="btn-secondary close-btn-register" style="margin-top: 10px;">Tutup</button>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
